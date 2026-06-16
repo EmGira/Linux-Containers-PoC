@@ -52,5 +52,4 @@ The container works by:
 3. Using `clone()` to start a child process in new namespaces.
 4. The child process then `chroot`s into the jail, mounts `/proc`, and executes a shell.
 
----
-*Note: This is a learning project and should not be used in production environments.*
+
